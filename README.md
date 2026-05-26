@@ -24,7 +24,7 @@ The system helps organizations:
 
 # 👨‍💻 Author
 
-## Ansh Adhikari
+## Ansh Adhikari and Harshdeep Singh
 
 B.Tech Computer Science Engineering  
 BML Munjal University  
